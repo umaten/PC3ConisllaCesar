@@ -1,0 +1,117 @@
+body{
+    background-color: black;
+    color: white;
+    height: 3000px;
+    padding: 0;
+    margin-left: 250px;
+}
+
+.elcontainer{
+    width: 200px;
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    
+}
+
+
+.div1{
+    list-style: none;
+    width: 200px;
+    position: relative;
+    // background-color: grey;
+
+    ul{
+        list-style: none;
+        padding: 0;
+        gap: 2rem;
+        display: flex;
+        flex-direction: column;
+        
+        a{
+            color: white;
+            background-color: green;
+            text-decoration: none;
+            padding: 2rem;
+            display: block;
+            -webkit-transition: 1s 2s;
+            -moz-transition: 1s 2s;
+
+            @supports (position: sticky){
+                transition: 0.3s 0.2s;
+                transition-timing-function: cubic-bezier(0.075, 0.82, 0.165, 1);
+            }
+
+            
+
+            &:hover{
+                background-color: blue;
+                -webkit-transform: translateX(0px);
+                -moz-transform: translateX(0px);
+                -ms-transform: translateX(0px);
+                @supports (position: sticky){
+                    transform: translateX(20px);
+                }
+            }
+        }
+    }
+}
+
+.cardscontent{
+    // display: flex;
+    margin-top: 3rem;
+    // margin-left: 5rem;
+}
+// card
+.card{
+    flex-direction: row;
+    display: flex;
+    gap: 2rem;
+}
+
+.div2{
+    height: 300px;
+    width: 200px;
+    background-color: gold;
+    // er forba'
+    -webkit-animation: 5s mostrarcard infinite;
+    -moz-animation: 5s mostrarcard infinite;
+    @supports (position: sticky){
+    animation: 1.5s ease-in ;
+    animation-name: mostrarcard;
+    animation-iteration-count: infinite;
+    opacity: 0.5;
+    text-align: center;
+    align-content: center;
+    font-size: 2rem;
+    font-weight: bold;
+    }
+    
+    
+
+    @keyframes mostrarcard {
+        0%{
+            opacity: 0.5;
+        }
+        20%{
+            opacity: 1;;
+        }
+        40%{
+            opacity: 1;;
+            transform: translateY(20px);
+        }
+        60%{
+            opacity: 1;;
+            transform: translateY(20px);
+        }
+        80%{
+            opacity: 1;
+            transform: translateY(20px);
+        }
+        100%{
+            opacity: 1;
+            transform: translateY(20px);
+        }
+    }
+}
